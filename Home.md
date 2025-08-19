@@ -6,7 +6,7 @@ This application is a powerful, all-in-one toolkit designed for professionals wh
 
 ### ✍️ Text Editor
 
-[<img align="left" src="https://github.com/rabazco/DocToys/blob/main/doc/images/overview/TextEditor_small.png" />](https://github.com/rabazco/DocToys/wiki/Modules/TextEditor-Overview) [DocToys Text Editor](https://github.com/rabazco/DocToys/wiki/Modules/TextEditor-Overview) is a clean, multi-tabbed text editor with **auto-save**, perfect for writing and editing notes, contracts, or documentation drafts.
+[<img align="left" src="https://github.com/rabazco/DocToys/blob/main/doc/images/overview/TextEditor_small.png" />](https://github.com/rabazco/DocToys/wiki/TextEditor-Overview) [DocToys Text Editor](https://github.com/rabazco/DocToys/wiki/TextEditor-Overview) is a clean, multi-tabbed text editor with **auto-save**, perfect for writing and editing notes, contracts, or documentation drafts.
 -   Tabbed interface
 -   Saves your work automatically
 -   Office look
@@ -17,7 +17,7 @@ This application is a powerful, all-in-one toolkit designed for professionals wh
 
 ### 🧠 Document Assembler
 
-[<img align="left" src="https://github.com/rabazco/DocToys/blob/main/doc/images/overview/DocumentAssembler_small.png" />](https://github.com/rabazco/DocToys/wiki/Modules/DocumentAssembler-Overview) [Document Assember](https://github.com/rabazco/DocToys/wiki/Modules/DocumentAssembler-Overview). Generate complete legal documents from structured **XML files**, such as tax forms. Ideal for automating inheritance statements, asset summaries, and more.
+[<img align="left" src="https://github.com/rabazco/DocToys/blob/main/doc/images/overview/DocumentAssembler_small.png" />](https://github.com/rabazco/DocToys/wiki/DocumentAssembler-Overview) [Document Assember](https://github.com/rabazco/DocToys/wiki/DocumentAssembler-Overview). Generate complete legal documents from structured **XML files**, such as tax forms. Ideal for automating inheritance statements, asset summaries, and more.
 -   Merge fields into Word templates
 -   Save hours of manual rewriting
 -   Avoid redundancy and errors
@@ -28,7 +28,7 @@ This application is a powerful, all-in-one toolkit designed for professionals wh
 
 ### 📎 PDF Merge
 
-[<img align="left" src="https://github.com/rabazco/DocToys/blob/main/doc/images/overview/PDFMerge_small.png" />](https://github.com/rabazco/DocToys/wiki/Modules/PDFMerge-Overview) [PDF Merge](https://github.com/rabazco/DocToys/wiki/Modules/PDFMerge-Overview). Combine multiple PDFs into a single, polished file. Essential for submitting grouped legal evidence or tax documents.
+[<img align="left" src="https://github.com/rabazco/DocToys/blob/main/doc/images/overview/PDFMerge_small.png" />](https://github.com/rabazco/DocToys/wiki/PDFMerge-Overview) [PDF Merge](https://github.com/rabazco/DocToys/wiki/PDFMerge-Overview). Combine multiple PDFs into a single, polished file. Essential for submitting grouped legal evidence or tax documents.
 -   Drag-and-drop support
 -   Preserves order and formatting
 -   Output ready for digital filing
@@ -40,7 +40,7 @@ This application is a powerful, all-in-one toolkit designed for professionals wh
 
 ### ✂️ PDF Split
 
-[<img align="left" src="https://github.com/rabazco/DocToys/blob/main/doc/images/overview/PDFSplit_small.png" />](https://github.com/rabazco/DocToys/wiki/Modules/PDFSplit-Overview)[PDF Split](https://github.com/rabazco/DocToys/wiki/Modules/PDFSplit-Overview). Extract specific pages from large PDFs—ideal for isolating relevant sections of tax forms or reports.
+[<img align="left" src="https://github.com/rabazco/DocToys/blob/main/doc/images/overview/PDFSplit_small.png" />](https://github.com/rabazco/DocToys/wiki/PDFSplit-Overview)[PDF Split](https://github.com/rabazco/DocToys/wiki/PDFSplit-Overview). Extract specific pages from large PDFs—ideal for isolating relevant sections of tax forms or reports.
 -   Select individual or range of pages
 -   Lightweight and fast
 -   Keeps original files untouched
