@@ -31,7 +31,7 @@ El módulo Ensamblador de Documentos te ayuda a generar automáticamente documen
 ### ➕ Insertar Controles de Contenido
 
 Los controles de contenido son marcadores de posición en tu plantilla `.docx` que se llenarán con datos de tu archivo fuente `.xml`.
-| Platform |  Action|
+| Plataforma |  Acción|
 |--|--|
 | **Microsoft Word** | Habilita la **Pestaña de Desarrollador** y usa **Controles de Contenido de Texto Enriquecido** |
 | **LibreOffice Writer** | Usa **Controles de Contenido** desde la barra de herramientas o mediante un atajo |
