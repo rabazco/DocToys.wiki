@@ -1,6 +1,6 @@
-# 📄 Document Assembler
+# 📄 DocMaker
 
-The Document Assembler module helps you automatically generate richly formatted `.docx` documents by merging structured data from XML files into predefined templates. This tool is ideal for legal professionals, advisors, and administrative agencies looking to save time and avoid manual errors.
+The DocMaker module helps you automatically generate richly formatted `.docx` documents by merging structured data from XML files into predefined templates. This tool is ideal for legal professionals, advisors, and administrative agencies looking to save time and avoid manual errors.
 
 
 ## ✨ Key Features
@@ -104,9 +104,9 @@ We really appreciate your business.
 <br>
 <br>
 
-## 🧩 Template Command Reference for the Document Assembler
+## 🧩 Template Command Reference for the DocMaker
 
-The document assembler uses XML-based commands embedded in rich text content controls to dynamically generate document content. Below are the recognized commands and how to use them.
+The DocMaker uses XML-based commands embedded in rich text content controls to dynamically generate document content. Below are the recognized commands and how to use them.
 
 ----------
 

@@ -1,6 +1,6 @@
-# 📄 Ensamblador de Documentos
+# 📄 DocMaker
 
-El módulo Ensamblador de Documentos te ayuda a generar automáticamente documentos `.docx` con formato enriquecido al fusionar datos estructurados desde archivos XML en plantillas predefinidas. Esta herramienta es ideal para profesionales legales, asesores y gestores que buscan ahorrar tiempo y evitar errores manuales.
+El módulo DocMaker te ayuda a generar automáticamente documentos `.docx` con formato enriquecido al fusionar datos estructurados desde archivos XML en plantillas predefinidas. Esta herramienta es ideal para profesionales legales, asesores y gestores que buscan ahorrar tiempo y evitar errores manuales.
 
 
 ## ✨ Características principales
@@ -104,7 +104,7 @@ _No olvides: Tu nuevo ID de cliente es `<Content Select="./CustomerID"/>`_
 
 ## 🧩 Referencia de Comandos de Plantillas para el Constructor de Documentos
 
-El ensamblador de documentos usa comandos basados en XML incrustados en controles de contenido de texto rico para generar dinámicamente el contenido del documento. A continuación, se presentan los comandos reconocidos y cómo usarlos.
+El DocMaker usa comandos basados en XML incrustados en controles de contenido de texto rico para generar dinámicamente el contenido del documento. A continuación, se presentan los comandos reconocidos y cómo usarlos.
 
 ----------
 

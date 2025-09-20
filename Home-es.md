@@ -15,9 +15,9 @@ Esta aplicación es una poderosa caja de herramientas todo en uno diseñada para
 <br/>
 <br/>
 
-### 🧠 Ensamblador de Documentos
+### 🧠 DocMaker
 
-[<img align="left" src="https://github.com/rabazco/DocToys/blob/main/doc/images/overview/DocumentAssembler_small.png" />](https://github.com/rabazco/DocToys/wiki/DocumentAssembler-Overview-es)[Ensamblador de Documentos](https://github.com/rabazco/DocToys/wiki/DocumentAssembler-Overview-es) . Genera documentos legales completos a partir de archivos estructurados en **XML**, como formularios fiscales. Ideal para automatizar declaraciones de herencia, resúmenes de activos y más.
+[<img align="left" src="https://github.com/rabazco/DocToys/blob/main/doc/images/overview/DocumentAssembler_small.png" />](https://github.com/rabazco/DocToys/wiki/DocMaker-Overview-es)[Ensamblador de Documentos](https://github.com/rabazco/DocToys/wiki/DocMaker-Overview-es) . Genera documentos legales completos a partir de archivos estructurados en **XML**, como formularios fiscales. Ideal para automatizar declaraciones de herencia, resúmenes de activos y más.
 -   Fusiona campos en plantillas de Word
 -   Ahorra horas de reescritura manual
 -   Evita redundancias y errores

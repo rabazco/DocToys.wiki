@@ -15,9 +15,9 @@ This application is a powerful, all-in-one toolkit designed for professionals wh
 <br/>
 <br/>
 
-### 🧠 Document Assembler
+### 🧠 DocMaker
 
-[<img align="left" src="https://github.com/rabazco/DocToys/blob/main/doc/images/overview/DocumentAssembler_small.png" />](https://github.com/rabazco/DocToys/wiki/DocumentAssembler-Overview) [Document Assember](https://github.com/rabazco/DocToys/wiki/DocumentAssembler-Overview). Generate complete legal documents from structured **XML files**, such as tax forms. Ideal for automating inheritance statements, asset summaries, and more.
+[<img align="left" src="https://github.com/rabazco/DocToys/blob/main/doc/images/overview/DocumentAssembler_small.png" />](https://github.com/rabazco/DocToys/wiki/DocMaker-Overview) [Document Assember](https://github.com/rabazco/DocToys/wiki/DocMaker-Overview). Generate complete legal documents from structured **XML files**, such as tax forms. Ideal for automating inheritance statements, asset summaries, and more.
 -   Merge fields into Word templates
 -   Save hours of manual rewriting
 -   Avoid redundancy and errors
