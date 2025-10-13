@@ -2,6 +2,9 @@
 
 El módulo DocMaker te ayuda a generar automáticamente documentos `.docx` con formato enriquecido al fusionar datos estructurados desde archivos XML en plantillas predefinidas. Esta herramienta es ideal para profesionales legales, asesores y gestores que buscan ahorrar tiempo y evitar errores manuales.
 
+[![How To Use DocMaker in DocToys](https://github.com/rabazco/DocToys/blob/main/doc/images/overview/doctoys_msstore_document_assembler_es.png)](https://www.youtube.com/watch?v=iXC3BG4pZYs)
+
+Haz clic en la imagen para ver el tutorial de DocMaker en YouTube.
 
 ## ✨ Características principales
 
